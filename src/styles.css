@@ -310,6 +310,7 @@ button { font: inherit; }
 }
 
 @media (max-width: 900px) {
+  .hero-sky::before { background-position: 68% 42%; }
   .hero-content { grid-template-columns: minmax(0, 1fr) minmax(300px, .8fr); padding: 0 5%; }
   .hero-title-main { font-size: clamp(78px, 12vw, 120px); }
   .hero-title-script { font-size: clamp(82px, 12vw, 124px); }
@@ -322,6 +323,7 @@ button { font: inherit; }
 }
 
 @media (max-width: 650px) {
+  .hero-sky::before { background-position: 74% 42%; }
   html { scroll-padding-top: 70px; }
   .floating-nav { top: 12px; min-width: 0; width: calc(100% - 28px); max-width: 420px; height: 47px; gap: 8px; }
   .nav-identity { font-size: 10px; }
