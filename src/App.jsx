@@ -427,9 +427,29 @@ function App() {
               {activeVerb === verbs.length - 1 ? "" : "something meaningful."}
             </h2>
             <p>Have an idea, an interesting challenge, or just want to say hello?</p>
-            <a className="contact-button" href="mailto:your.email@example.com">
-              Get in touch <span>↗</span>
-            </a>
+            <div className="contact-actions">
+              <a className="contact-button" href="mailto:mohitpratap5712@gmail.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 6h16v12H4z" />
+                  <path d="m4 7 8 6 8-6" />
+                </svg>
+                Get in touch <span>↗</span>
+              </a>
+              <a
+                className="contact-instagram"
+                href="https://www.instagram.com/op_mohit_7773/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Mohit's Instagram profile (opens in a new tab)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle className="instagram-flash" cx="18" cy="6" r="1" />
+                </svg>
+                Instagram
+              </a>
+            </div>
           </Reveal>
           <div className="contact-footer">
             <a className="footer-name" href="#home"><span className="nav-avatar">M</span> MOHIT PRATAP SINGH</a>

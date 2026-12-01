@@ -40,9 +40,9 @@ button { font: inherit; }
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  border: 1px solid rgba(255, 255, 255, .76);
+  /* border: 1px solid rgba(255, 255, 255, .76); */
   border-radius: 30px;
-  background: rgba(245, 251, 255, .72);
+  background: rgba(245, 251, 255, 0.322);
   box-shadow: 0 8px 30px rgba(13, 49, 79, .12), inset 0 1px rgba(255, 255, 255, .9);
   color: #152437;
   backdrop-filter: blur(18px);
@@ -286,9 +286,15 @@ button { font: inherit; }
 .contact-content h2 .changing-verb { display: inline-block; min-width: 4ch; color: #c5ebff; font-family: "Caveat", cursive; font-size: 1.05em; font-weight: 600; letter-spacing: -.03em; white-space: nowrap; vertical-align: -.03em; }
 .contact-content h2 .changing-verb > span { display: inline-block; }
 .contact-content p { margin: 20px 0 22px; color: #e3f3ff; font-size: 12px; }
-.contact-button { display: inline-flex; align-items: center; gap: 35px; padding: 12px 17px; border: 1px solid #ffffffa3; border-radius: 30px; color: #12466d; background: #ffffffec; font-size: 10px; font-weight: 700; transition: transform .2s, background .2s; }
+.contact-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.contact-button, .contact-instagram { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 43px; padding: 11px 16px; border: 1px solid #ffffffa3; border-radius: 30px; font-size: 10px; font-weight: 700; transition: transform .2s, background .2s, color .2s; }
+.contact-button { color: #12466d; background: #ffffffec; }
 .contact-button:hover { transform: translateY(-3px); background: white; }
 .contact-button span { font-size: 17px; }
+.contact-button svg, .contact-instagram svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8; }
+.contact-instagram { color: white; background: #ffffff14; }
+.contact-instagram:hover { transform: translateY(-3px); background: #ffffff2b; }
+.contact-instagram .instagram-flash { fill: currentColor; stroke: none; }
 .contact-orb { position: absolute; top: 40px; right: 5%; width: 390px; height: 390px; border: 1px solid #ffffff24; border-radius: 50%; box-shadow: 0 0 0 38px #ffffff0c, 0 0 0 78px #ffffff09; }
 .contact-orb::before, .contact-orb::after { position: absolute; content: ""; inset: 55px; border: 1px solid #ffffff20; border-radius: 50%; }
 .contact-orb::after { inset: 110px; background: radial-gradient(circle, #ffffff2b, transparent 70%); }
